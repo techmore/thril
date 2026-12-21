@@ -1,0 +1,12 @@
+f1cff03b3f9c4257505e4fb93cbc0908ae30ccff6aa6739a4b1009ca5ae37619  ./CCS_V23-source-and-tests.zip
+524efdb2916bc79bfe35c4ea1b31789d87f6eff8fadead77a43f0d8ee2c800df  ./CCS_V23/CCS_V23.ino
+6c1c623505f849f3186e2fb55e72d550fce25d7d38a7d13fd8bf0a354fbb2911  ./CCS_V23/Recovery-notes.md
+babb2e064058f3a6afcbf66610e9439404d01e0de8e54766341a514b50f9c252  ./Nano-R4-V23-2026-12-17.zip
+7afd5d4acbc5a5b8cd6977f798b7b3770a73821957f87d778caa4ee0b60ffe0c  ./Nano-R4-code-flash.bin
+fcb0bd690dcccea7a24f5e2acf6a9c1fda2bf771f4f53964987210fed4eeae9c  ./README.md
+8bed4524fa3a0f9a327bcddbde6dfb2df4ada652c3d728db7b8921c5499e3b94  ./Recovery.txt
+5199ca3dfdc9cfe596cbbbbdcd7802ce2fd8413027aa5357bce83ffb7dd57305  ./V23-application-region.bin
+7afd5d4acbc5a5b8cd6977f798b7b3770a73821957f87d778caa4ee0b60ffe0c  ./tests/Nano-R4-code-flash.bin
+a03af19f30846b7f7404864d12f6c3649269a78b2955030f229e94e606b3d766  ./tests/README.md
+a0b9df37f0646c11800b94cec2b75738adc754907b544d57b7d6968d8571c545  ./tests/mock.cpp
+3728f7b4b787712c680cc3453554b5e541518fc572dbcc3200687b452fbc46ca  ./tests/test.py

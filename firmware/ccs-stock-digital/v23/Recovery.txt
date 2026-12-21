@@ -1,0 +1,10 @@
+Arduino Nano R4 | CCS fixture | USB DFU readback 2026-12-21
+Two independent reads of all 262144 code flash bytes matched exactly.
+The application vector table at 0x4000 points to reset vector 0xC7B5.
+The text 'v23 2026-12-17' at 0x13109 is referenced at 0x4714 and 0x4D44.
+
+Nano-R4-code-flash.bin covers 0x00000 through 0x3FFFF, including bootloader.
+V23-application-region.bin covers 0x04000 through 0x3FFFF, including unused space and possible remnants of previous sketches.
+These are archival images. Do not upload the full image as a sketch.
+Separate data flash (EEPROM), configuration and original Arduino source are not included.
+No erase or flash programming was performed. Restoration has not been tested.
